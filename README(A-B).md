@@ -56,7 +56,7 @@ Cookie Cats - мобільна гра, у якій користувачі сти
 | D1 Retention | 44,82% | 44,23% | −0,59 в.п. | −1,32% | 0,0744 |
 | D7 Retention | 19,02% | 18,20% | −0,82 в.п. | −4,31% | 0,0016 |
 
-![Порівняння D1 та D7 Retention](<img width="888" height="487" alt="image" src="https://github.com/user-attachments/assets/2cacb7ff-1526-489b-81cd-851fef6e16d4" />)
+<img width="888" height="487" alt="image" src="https://github.com/user-attachments/assets/2cacb7ff-1526-489b-81cd-851fef6e16d4" />
 
 - Для D1 Retention статистично значущої різниці не виявлено.
 - Для D7 Retention двосторонній тест показав статистично значущу різницю на користь `gate_30`.
@@ -80,7 +80,7 @@ Cookie Cats - мобільна гра, у якій користувачі сти
 
 Виявлено екстремальне значення - 49 854 раунди в групі `gate_30`. Для аналізу Retention запис залишено, а для ігрової активності проведено додаткове порівняння без нього.
 
-![Розподіл ігрових раундів](<img width="1487" height="485" alt="image" src="https://github.com/user-attachments/assets/35b3e9b6-873d-40b4-9af6-b562f5e7df20" />)
+<img width="1487" height="485" alt="image" src="https://github.com/user-attachments/assets/35b3e9b6-873d-40b4-9af6-b562f5e7df20" />
 
 
 | Метрика | gate_30 | gate_40 |
@@ -89,7 +89,7 @@ Cookie Cats - мобільна гра, у якій користувачі сти
 | Середня кількість раундів без викиду | 51,34 | 51,30 |
 | Медіана | 17 | 16 |
 
-![Ігрова активність з викидом та без](<img width="885" height="487" alt="image" src="https://github.com/user-attachments/assets/93ee8855-47e3-4fe1-a972-1173673dba9e" />)
+<img width="885" height="487" alt="image" src="https://github.com/user-attachments/assets/93ee8855-47e3-4fe1-a972-1173673dba9e" />
 
 Без викиду різниця середніх становить лише 0,04 раунду. Статистична значущість різниці ігрової активності не перевірялася.
 
